@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight: #1B1A3A;
+  --color-midnight-dark: #121124;
+  --color-midnight-card: #24224D;
+  --color-midnight-border: #322F63;
+  --color-midnight-hover: #2E2B5C;
+
+  --color-coral: #FF6B6B;
+  --color-coral-glow: #FF8787;
+  --color-coral-soft: #FFE5E5;
+
+  --color-amber: #FFB347;
+  --color-amber-glow: #FFC46B;
+  --color-amber-soft: #FFF3E0;
+
+  --color-lavender: #C9C2F0;
+  --color-lavender-soft: #EBE8FB;
+  --color-lavender-dark: #9389C9;
+
+  --color-mint: #4ECCA3;
+  --color-mint-glow: #70F3C8;
+
+  --color-paper: #FDF6F0;
+  --color-paper-card: #FFFFFF;
+  --color-paper-border: #EFE5DC;
+  --color-paper-darkText: #2B263B;
+
+  --font-display: 'Plus Jakarta Sans', 'Outfit', sans-serif;
+  --font-sans: 'Inter', sans-serif;
+
+  --shadow-glow-coral: 0 0 25px -5px rgba(255, 107, 107, 0.4);
+  --shadow-glow-amber: 0 0 25px -5px rgba(255, 179, 71, 0.4);
+  --shadow-glow-mint: 0 0 25px -5px rgba(78, 204, 163, 0.4);
+  --shadow-glow-lavender: 0 0 25px -5px rgba(201, 194, 240, 0.3);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+  overflow-x: hidden;
+}
+
+/* Custom Utilities & Glassmorphic Effects */
+.glass-panel {
+  background: rgba(36, 34, 77, 0.65);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(201, 194, 240, 0.15);
+}
+
+.light .glass-panel {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(239, 229, 220, 0.9);
+}
+
+.glass-card {
+  background: linear-gradient(135deg, rgba(36, 34, 77, 0.75) 0%, rgba(27, 26, 58, 0.9) 100%);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.light .glass-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(253, 246, 240, 0.92) 100%);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(239, 229, 220, 0.9);
+}
+
+/* Custom Smooth Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 194, 240, 0.25);
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 107, 107, 0.5);
+  background-clip: content-box;
+}
+
+/* Hide scrollbars for filter chips while allowing smooth horizontal swipe */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
